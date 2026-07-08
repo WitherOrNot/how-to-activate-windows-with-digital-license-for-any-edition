@@ -4,7 +4,7 @@ Still trivial.
 
 <img width="875" height="326" alt="image" src="https://github.com/user-attachments/assets/6ae5d3a9-e265-40ec-844b-3c4fa1b997cd" />
 
-<img width="992" height="442" alt="image" src="https://github.com/user-attachments/assets/04e60fd9-d112-48fe-9a5b-35744dee5c3f" />
+<img width="1000" height="448" alt="image" src="https://github.com/user-attachments/assets/583f27e8-3bc0-41ce-accf-3aa32c40d12c" />
 
 <img width="870" height="257" alt="image" src="https://github.com/user-attachments/assets/7ac61b63-4112-4ffd-9c35-8045d2cf5793" />
 
